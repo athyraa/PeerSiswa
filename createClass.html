@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PeerSiswa - Create Class</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Bootstrap 5 CSS & Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold text-primary" href="dashboard.html">
+                <i class="bi bi-mortarboard-fill"></i> PeerSiswa
+            </a>
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link btn btn-outline-primary px-4 fw-bold" href="login.html">Login</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Sidebar -->
+            <nav class="col-md-2 sidebar d-none d-md-block">
+                <div class="position-sticky pt-4">
+                    <ul class="nav flex-column">
+                        <li class="nav-item mb-2">
+                            <a class="nav-link" href="dashboard.html">
+                                <i class="bi bi-house-door-fill me-2"></i> Home
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link" href="notes.html">
+                                <i class="bi bi-journal-text me-2"></i> Notes
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link" href="askpeer.html">
+                                <i class="bi bi-question-circle me-2"></i> AskPeer
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+
+            <!-- Main Content -->
+            <main class="col-md-10 ms-sm-auto main-content">
+                <div class="container py-4">
+                    <h1 class="mb-4 fw-bold text-primary">Create Class</h1>
+
+                    <div class="card shadow-sm border-0">
+                        <div class="card-body">
+                            <form>
+                                <div class="mb-3">
+                                    <label for="className" class="form-label fw-bold">Class Name</label>
+                                    <input type="text" class="form-control" id="className" placeholder="Enter class name" required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="date" class="form-label fw-bold">Date</label>
+                                    <input type="date" class="form-control" id="date" required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="time" class="form-label fw-bold">Time</label>
+                                    <input type="time" class="form-control" id="time" required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="tutorName" class="form-label fw-bold">Tutor Name</label>
+                                    <input type="text" class="form-control" id="tutorName" placeholder="Enter tutor name" required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="meetLink" class="form-label fw-bold">Google Meet Link</label>
+                                    <input type="url" class="form-control" id="meetLink" placeholder="https://meet.google.com/xxx-xxxx-xxx" required>
+                                </div>
+
+                                <div class="d-flex justify-content-end">
+                                    <a href="dashboard.html" class="btn btn-secondary me-2">Cancel</a>
+                                    <button type="submit" class="btn btn-primary fw-bold">Create Class</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

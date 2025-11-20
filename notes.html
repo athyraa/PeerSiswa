@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PeerSiswa - Notes</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Bootstrap 5 CSS & Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <style>
+        body { background-color: #f8f9fa; }
+        .sidebar { min-height: 100vh; background: #fff; border-right: 1px solid #e3e3e3; }
+        .sidebar .nav-link.active { background: #e3f2fd; font-weight: 600; color: #0d6efd !important; }
+        .sidebar .nav-link { color: #333; transition: background .2s; }
+        .sidebar .nav-link:hover { background: #f1f1f1; }
+        .main-content { padding-top: 30px; }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold text-primary" href="dashboard.html">
+                <i class="bi bi-mortarboard-fill"></i> PeerSiswa
+            </a>
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link btn btn-outline-primary px-4 fw-bold" href="login.html">Login</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Sidebar -->
+            <nav class="col-md-2 sidebar d-none d-md-block">
+                <div class="position-sticky pt-4">
+                    <ul class="nav flex-column">
+                        <li class="nav-item mb-2">
+                            <a class="nav-link" href="dashboard.html">
+                                <i class="bi bi-house-door-fill me-2"></i> Home
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link active" href="notes.html">
+                                <i class="bi bi-journal-text me-2"></i> Notes
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link" href="askpeer.html">
+                                <i class="bi bi-question-circle me-2"></i> AskPeer
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+            <!-- Main Content -->
+            <main class="col-md-10 ms-sm-auto main-content">
+                <div class="container py-4">
+                    <h1 class="mb-4 fw-bold text-primary">Notes</h1>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="card shadow-sm border-0 mb-4">
+                                <div class="card-body">
+                                    <h5 class="card-title">Algebra Formulas</h5>
+                                    <p class="card-text">a² + b² = (a + b)² - 2ab</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card shadow-sm border-0 mb-4">
+                                <div class="card-body">
+                                    <h5 class="card-title">Newton Laws</h5>
+                                    <p class="card-text">F = ma</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card shadow-sm border-0 mb-4">
+                                <div class="card-body">
+                                    <h5 class="card-title">Photosynthesis</h5>
+                                    <p class="card-text">6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
